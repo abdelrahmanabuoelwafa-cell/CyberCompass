@@ -1,0 +1,175 @@
+CYBERCOMPASS — IMAGE SOURCES
+==============================================================================
+Purpose : prove that every photo used on the site is legal to use.
+Owner   : each member fills in their own rows. Do not delete other rows.
+Updated : 2026-11-30 (starter file — no images have been added yet)
+
+RULES
+------------------------------------------------------------------------------
+1. Use only images you are allowed to use: your own photos, free-license
+   stock, or a documented educational-use source approved by the professor.
+2. Every file in images/edited/ must have one row in this file.
+3. Keep the original source URL. A search-results page is not a source URL.
+4. Record the license exactly as the source states it.
+5. If a person is recognisable, confirm you have permission to publish the
+   photo, or choose a different image.
+6. Do not use logos, brand names, or screenshots of real companies.
+7. File names are lowercase, no spaces, no uppercase letters, hyphenated.
+   Example: images/edited/member5/image1-edited.jpg
+
+SOURCE TABLE
+------------------------------------------------------------------------------
+Columns:
+  Member | Section | File | Source URL | License | Photographer | Date | Notes
+
+Member 1 — Mohamed Gamal (Home)
+------------------------------------------------------------------------------
+  Member            :
+  Section           : #home
+  File              :
+  Source URL        :
+  License           :
+  Photographer      :
+  Date downloaded   :
+  Notes             :
+
+  Member            :
+  Section           : #home
+  File              :
+  Source URL        :
+  License           :
+  Photographer      :
+  Date downloaded   :
+  Notes             :
+
+Member 2 — Abdelrahman Azab (Password Security)
+------------------------------------------------------------------------------
+  Member            :
+  Section           : #password
+  File              :
+  Source URL        :
+  License           :
+  Photographer      :
+  Date downloaded   :
+  Notes             :
+
+  Member            :
+  Section           : #password
+  File              :
+  Source URL        :
+  License           :
+  Photographer      :
+  Date downloaded   :
+  Notes             :
+
+Member 3 — Salman (Phishing Awareness)
+------------------------------------------------------------------------------
+  Member            :
+  Section           : #phishing
+  File              :
+  Source URL        :
+  License           :
+  Photographer      :
+  Date downloaded   :
+  Notes             :
+
+  Member            :
+  Section           : #phishing
+  File              :
+  Source URL        :
+  License           :
+  Photographer      :
+  Date downloaded   :
+  Notes             :
+
+Member 4 — Ziad Wael (Data Protection)
+------------------------------------------------------------------------------
+  Member            :
+  Section           : #data
+  File              :
+  Source URL        :
+  License           :
+  Photographer      :
+  Date downloaded   :
+  Notes             :
+
+  Member            :
+  Section           : #data
+  File              :
+  Source URL        :
+  License           :
+  Photographer      :
+  Date downloaded   :
+  Notes             :
+
+Member 5 — Abdelrahman Abdallah (Design System + Safe Internet)
+------------------------------------------------------------------------------
+  Member            : Abdelrahman Abdallah
+  Section           : #safe-internet
+  File              : images/edited/member5/image1-edited.jpg
+  Source URL        :
+  License           :
+  Photographer      :
+  Date downloaded   :
+  Notes             : Feature image — student on a laptop using public Wi-Fi.
+
+  Member            : Abdelrahman Abdallah
+  Section           : #safe-internet
+  File              : images/edited/member5/image2-edited.jpg
+  Source URL        :
+  License           :
+  Photographer      :
+  Date downloaded   :
+  Notes             : Checking a website address in a browser.
+
+  Member            : Abdelrahman Abdallah
+  Section           : #safe-internet
+  File              : images/edited/member5/image3-edited.jpg
+  Source URL        :
+  License           :
+  Photographer      :
+  Date downloaded   :
+  Notes             : Software update notification.
+
+  Member            : Abdelrahman Abdallah
+  Section           : #safe-internet
+  File              : images/edited/member5/image4-edited.jpg
+  Source URL        :
+  License           :
+  Photographer      :
+  Date downloaded   :
+  Notes             : Email attachment on a laptop screen.
+
+  Member            : Abdelrahman Abdallah
+  Section           : #safe-internet
+  File              : images/edited/member5/image5-edited.jpg
+  Source URL        :
+  License           :
+  Photographer      :
+  Date downloaded   :
+  Notes             : Second verification step on a phone.
+
+Member 6 — Ziyad Sherif (Contact + Footer)
+------------------------------------------------------------------------------
+  Member            :
+  Section           : #contact
+  File              :
+  Source URL        :
+  License           :
+  Photographer      :
+  Date downloaded   :
+  Notes             :
+
+UNASSIGNED SECTIONS (#about, #gallery, #before-after)
+------------------------------------------------------------------------------
+  Do not add rows here until the team assigns an owner.
+  When assigned, copy the same block and fill it in.
+
+VERIFICATION CHECKLIST
+------------------------------------------------------------------------------
+[ ] Every image file on disk appears in this table.
+[ ] Every row has a direct source URL, not a search page.
+[ ] Every row has a license and photographer.
+[ ] No image shows a real company logo or brand name.
+[ ] No image shows a person without permission.
+[ ] File names match the table exactly (lowercase, hyphenated).

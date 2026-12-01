@@ -1,0 +1,453 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Safe Internet â€” CyberCompass</title>
+  <meta name="description" content="Practical everyday habits for safer browsing, public Wi-Fi, updates, and account protection.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/safe-internet.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to content</a>
+
+<!-- ============================================================
+     NAVBAR â€” Shared navigation bar across all pages
+     ============================================================ -->
+<header class="navbar">
+  <div class="container navbar-inner">
+    <a class="brand" href="../home.html">
+      <span class="brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M15.5 8.5l-2 5-5 2 2-5 5-2z" />
+        </svg>
+      </span>
+      <span class="brand-name">Cyber<span class="brand-accent">Compass</span></span>
+    </a>
+
+    <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Toggle navigation menu">
+    <label class="nav-burger" for="nav-toggle">
+      <span class="nav-burger-line" aria-hidden="true"></span>
+      <span class="nav-burger-line" aria-hidden="true"></span>
+      <span class="nav-burger-line" aria-hidden="true"></span>
+      <span class="visually-hidden">Menu</span>
+    </label>
+
+    <nav class="nav" aria-label="Main navigation">
+      <ul class="nav-links" role="list">
+        <li><a href="../home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="password.html">Passwords</a></li>
+        <li><a href="phishing.html">Phishing</a></li>
+        <li><a href="data-protection.html">Data</a></li>
+        <li><a href="safe-internet.html" aria-current="page">Safe Internet</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="before-after.html">Before &amp; After</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+  <!-- ============================================================
+       PART 1: Page Hero Header (Title + safe.jpg)
+       ============================================================ -->
+  <section class="page-head safe-head" aria-labelledby="safe-internet-title">
+    <div class="section-glow" aria-hidden="true"></div>
+    <div class="container page-head-inner">
+      <div class="page-head-copy">
+        <span class="eyebrow">06 / SAFE INTERNET</span>
+        <h1 id="safe-internet-title" class="page-head-title">Smart habits for a <span class="page-head-title-accent">safer internet</span></h1>
+        <p class="page-head-text">
+          Online safety is built on small daily habits, not technical jargon. Pause for three
+          seconds before you click, verify where you are signing in, and keep your devices
+          updated.
+        </p>
+      </div>
+
+      <div class="hero-media fade-up delay-2">
+        <img
+          src="../images/image_for_page/safe.jpg"
+          alt="Safe internet awareness visual"
+          width="1200"
+          height="800"
+          decoding="async"
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SAFE INTERNET CONTENT - Owner: Abdelrahman Abdallah
+       Prefix: safe-
+       Structure:
+         1. Page Hero Header (Title + safe.jpg)
+         2. Three-Step Quick Rule (Pause, Verify, Protect)
+         3. Main Feature Box (Edited Image + Key Habits)
+         4. Core Topics Grid (7 Cards)
+         5. Practical Tools (Public Wi-Fi Checklist + URL Checker)
+         6. Quick Comparison Table (Risk vs. Safe Habit)
+       ============================================================ -->
+  <section id="safe-internet" class="section safe-section" aria-label="Safe internet guide">
+    <div class="section-glow" aria-hidden="true"></div>
+    <div class="container">
+
+      <!-- ----------------------------------------------------------
+           PART 2: Quick 3-Step Rule (Pause -> Verify -> Protect)
+           ---------------------------------------------------------- -->
+      <div class="safe-pillars" role="list" aria-label="Three core safe internet habits">
+        <div class="card safe-pillar" role="listitem">
+          <span class="badge">1. Pause</span>
+          <h2 class="safe-pillar-title">Stop before you click</h2>
+          <p class="safe-pillar-text">Take three seconds before clicking urgent links, ads, or pop-ups.</p>
+        </div>
+
+        <div class="card safe-pillar" role="listitem">
+          <span class="badge">2. Verify</span>
+          <h2 class="safe-pillar-title">Check the real domain</h2>
+          <p class="safe-pillar-text">Read the website address carefully before typing any password.</p>
+        </div>
+
+        <div class="card safe-pillar" role="listitem">
+          <span class="badge">3. Protect</span>
+          <h2 class="safe-pillar-title">Lock your accounts</h2>
+          <p class="safe-pillar-text">Turn on automatic updates and two-step verification (MFA).</p>
+        </div>
+      </div>
+
+      <!-- ----------------------------------------------------------
+           PART 3: Main Feature Box (1 Edited Photo + Key Habits)
+           ---------------------------------------------------------- -->
+      <div class="safe-feature">
+        <figure class="card safe-figure">
+          <div class="img-frame safe-media">
+            <img
+              class="safe-img"
+              src="../images/edited/member5/image1-edited.jpg"
+              alt="A student using a laptop on a public Wi-Fi network in a cafÃ©"
+              width="1200"
+              height="800"
+              loading="lazy"
+              decoding="async"
+            >
+          </div>
+          <figcaption class="caption safe-caption">
+            A few seconds of checking can protect your accounts and personal data anywhere you connect.
+          </figcaption>
+        </figure>
+
+        <div class="card safe-feature-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" />
+              <path d="M9 12l2 2 4-4" />
+            </svg>
+          </div>
+          <h2 class="safe-card-title">Think before you connect</h2>
+          <p class="safe-text">
+            Whether you are studying in a library, working in a cafÃ©, or browsing at home, a short
+            pause before you click or sign in stops most common threats. Safe browsing is not about
+            fear â€” it is about making smart choices automatic.
+          </p>
+          <ul class="check-list safe-key-list" role="list">
+            <li class="safe-key-item">Verify the website address before entering your password.</li>
+            <li class="safe-key-item">Treat public Wi-Fi like a crowded room, not a private desk.</li>
+            <li class="safe-key-item">Keep your browser, apps, and operating system up to date.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ----------------------------------------------------------
+           PART 4: Seven Core Safe Internet Topics
+           ---------------------------------------------------------- -->
+      <div class="safe-block-header">
+        <h2 class="safe-block-title">Everyday safety pillars</h2>
+        <p class="safe-block-subtitle">Seven simple rules that cover most everyday online risks.</p>
+      </div>
+
+      <div class="card-grid safe-grid">
+        <article class="card safe-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M3 12h18" />
+              <path d="M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9S9.5 5.5 12 3z" />
+            </svg>
+          </div>
+          <h3 class="safe-card-title">Safe browsing</h3>
+          <p class="safe-text">
+            Keep your browser updated and respect its security warnings. Close tabs or pop-ups
+            that rush you into clicking "Allow" or installing unknown extensions.
+          </p>
+        </article>
+
+        <article class="card safe-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M12 3v12" />
+              <path d="M7 10l5 5 5-5" />
+              <path d="M4 19h16" />
+            </svg>
+          </div>
+          <h3 class="safe-card-title">Trusted downloads only</h3>
+          <p class="safe-text">
+            Download apps only from official websites or verified app stores. Read each installer
+            screen carefully and uncheck bundled extras you did not ask for.
+          </p>
+        </article>
+
+        <article class="card safe-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M10 13a5 5 0 0 0 7.5.5l2-2a5 5 0 0 0-7-7l-1.5 1.5" />
+              <path d="M14 11a5 5 0 0 0-7.5-.5l-2 2a5 5 0 0 0 7 7l1.5-1.5" />
+            </svg>
+          </div>
+          <h3 class="safe-card-title">Checking website URLs</h3>
+          <p class="safe-text">
+            Always read the main domain name before signing in. Fake sites often add extra words,
+            hyphens, or look-alike letters to imitate a service you trust.
+          </p>
+        </article>
+
+        <article class="card safe-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M2 8.5a15 15 0 0 1 20 0" />
+              <path d="M5 12a11 11 0 0 1 14 0" />
+              <path d="M8.5 15.5a6 6 0 0 1 7 0" />
+              <circle cx="12" cy="19" r="1" />
+            </svg>
+          </div>
+          <h3 class="safe-card-title">Public Wi-Fi safety</h3>
+          <p class="safe-text">
+            Free Wi-Fi is convenient but shared with strangers. Switch to your mobile hotspot for
+            banking or sensitive logins, and turn off automatic Wi-Fi connection.
+          </p>
+        </article>
+
+        <article class="card safe-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M20 11a8 8 0 0 0-14.5-4.5L4 8" />
+              <path d="M4 4v4h4" />
+              <path d="M4 13a8 8 0 0 0 14.5 4.5L20 16" />
+              <path d="M20 20v-4h-4" />
+            </svg>
+          </div>
+          <h3 class="safe-card-title">Automatic updates</h3>
+          <p class="safe-text">
+            Software updates close security holes before attackers can use them. Turn on automatic
+            updates for your phone, laptop, browser, and daily apps.
+          </p>
+        </article>
+
+        <article class="card safe-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M21 11.5l-8.5 8.5a5 5 0 0 1-7-7L14 4.5a3.5 3.5 0 0 1 5 5L10.5 18a2 2 0 0 1-3-3L15 7.5" />
+            </svg>
+          </div>
+          <h3 class="safe-card-title">Suspicious attachments</h3>
+          <p class="safe-text">
+            Be cautious with unexpected files â€” especially archives or scripts. Confirm with the
+            sender through a separate message or call before opening anything unusual.
+          </p>
+        </article>
+
+        <article class="card safe-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <rect x="4" y="10" width="16" height="10" rx="2" />
+              <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+              <path d="M12 14v2" />
+            </svg>
+          </div>
+          <h3 class="safe-card-title">Two-step protection (MFA)</h3>
+          <p class="safe-text">
+            Pair a unique password with multi-factor authentication on every important account.
+            Even if a password leaks, a second verification step blocks most takeovers.
+          </p>
+        </article>
+      </div>
+
+      <!-- ----------------------------------------------------------
+           PART 5: Practical Tools (Wi-Fi Checklist + URL Checker)
+           ---------------------------------------------------------- -->
+      <div class="safe-lower">
+        <!-- Left Box: Public Wi-Fi Checklist -->
+        <div class="card safe-checklist-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <rect x="5" y="4" width="14" height="17" rx="2" />
+              <path d="M9 4V3h6v1" />
+              <path d="M8 12l2.5 2.5L16 9" />
+            </svg>
+          </div>
+          <h3 class="safe-card-title">Public Wi-Fi checklist</h3>
+          <p class="safe-text">
+            Run through these seven quick checks before using Wi-Fi in a cafÃ©, library, or airport.
+          </p>
+          <ul class="check-list safe-checklist" role="list">
+            <li class="safe-check-item">Use your mobile hotspot for banking or sensitive account logins.</li>
+            <li class="safe-check-item">Confirm the exact network name with staff before connecting.</li>
+            <li class="safe-check-item">Turn off auto-connect and forget public networks after use.</li>
+            <li class="safe-check-item">Avoid entering payment details on a network you do not control.</li>
+            <li class="safe-check-item">Use a trusted VPN when you need extra privacy on shared Wi-Fi.</li>
+            <li class="safe-check-item">Check for HTTPS, while remembering it encrypts traffic â€” it does not prove honesty.</li>
+            <li class="safe-check-item">Sign out of accounts and close the browser when you finish.</li>
+          </ul>
+        </div>
+
+        <!-- Right Box: Spot a Fake Web Address -->
+        <div class="card safe-url-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-4-4" />
+            </svg>
+          </div>
+          <h3 class="safe-card-title">Spot a fake web address</h3>
+          <p class="safe-text">
+            A familiar word in the middle of a link can be a trap. Always read the domain name
+            right before the first single slash (<code class="code">/</code>).
+          </p>
+
+          <div class="safe-url-list">
+            <div class="safe-url-row safe-url-good">
+              <span class="badge badge--success">Correct pattern</span>
+              <code class="code safe-url">https://portal.example.com/login</code>
+              <p class="safe-url-note">
+                The real domain is <strong>example.com</strong>. The padlock confirms an encrypted
+                connection, though you should still verify the domain name.
+              </p>
+            </div>
+
+            <div class="safe-url-row safe-url-bad">
+              <span class="badge badge--danger">Look-alike pattern</span>
+              <code class="code code--danger safe-url">https://portal.example.com.account-check.example/login</code>
+              <p class="safe-url-note">
+                The real domain is <strong>account-check.example</strong>. The familiar name is only
+                a subdomain used to disguise the real destination.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ----------------------------------------------------------
+           PART 6: Quick Reference Table (Risk vs. Safe Habit)
+           ---------------------------------------------------------- -->
+      <div class="card safe-table-card">
+        <div class="safe-block-header">
+          <h2 class="safe-block-title">Quick reference: risky habit vs. safe habit</h2>
+          <p class="safe-block-subtitle">
+            A side-by-side summary of common everyday situations and the safer choice to make.
+          </p>
+        </div>
+
+        <div class="safe-table-wrap">
+          <table class="safe-table">
+            <thead>
+              <tr>
+                <th scope="col">Everyday situation</th>
+                <th scope="col">Risky habit</th>
+                <th scope="col">Safe habit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Public Wi-Fi at a cafÃ©</td>
+                <td>Logging into banking or email on open Wi-Fi</td>
+                <td>Switch to mobile hotspot or use a trusted VPN</td>
+              </tr>
+              <tr>
+                <td>Login link in a message</td>
+                <td>Clicking the link and signing in immediately</td>
+                <td>Read the domain name or open the official site directly</td>
+              </tr>
+              <tr>
+                <td>Software update prompt</td>
+                <td>Clicking "Remind me later" for weeks</td>
+                <td>Enable automatic updates for OS, browser, and apps</td>
+              </tr>
+              <tr>
+                <td>New software installer</td>
+                <td>Clicking "Next" quickly without reading</td>
+                <td>Download from the official site and decline bundled extras</td>
+              </tr>
+              <tr>
+                <td>Important account login</td>
+                <td>Reusing one password with no second step</td>
+                <td>Use a unique password and turn on MFA</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<!-- ============================================================
+     FOOTER â€” Shared footer across all pages
+     ============================================================ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="../home.html">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M15.5 8.5l-2 5-5 2 2-5 5-2z" />
+            </svg>
+          </span>
+          <span class="brand-name">Cyber<span class="brand-accent">Compass</span></span>
+        </a>
+        <p>
+          Navigate the digital world safely. A student-built awareness project with clear,
+          beginner-friendly steps for everyday online life.
+        </p>
+      </div>
+
+      <div>
+        <h3>Explore</h3>
+        <ul class="footer-links" role="list">
+          <li><a href="about.html">About</a></li>
+          <li><a href="password.html">Password security</a></li>
+          <li><a href="phishing.html">Phishing awareness</a></li>
+          <li><a href="safe-internet.html">Safe internet</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Project</h3>
+        <ul class="footer-links" role="list">
+          <li><a href="data-protection.html">Data protection</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="before-after.html">Before &amp; after</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>Â© 2026 CyberCompass. A student-built awareness project.</span>
+      <span>Navigate the digital world safely.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

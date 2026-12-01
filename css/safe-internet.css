@@ -1,0 +1,230 @@
+/* ==========================================================================
+   CyberCompass — Safe Internet page styles
+   Owner: Abdelrahman Abdallah
+   Prefix: safe-
+   --------------------------------------------------------------------------
+   Rules:
+   - Uses only design tokens from css/global.css (no raw colors or fonts).
+   - Every selector is scoped under #safe-internet.
+   - Only breakpoints: 1024px, 768px, 480px.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   PART 2: Quick 3-Step Rule (3 equal boxes)
+   -------------------------------------------------------------------------- */
+#safe-internet .safe-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+}
+
+#safe-internet .safe-pillar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  padding: var(--space-5);
+}
+
+#safe-internet .safe-pillar-title {
+  margin-bottom: 0;
+  font-size: var(--text-lg);
+}
+
+#safe-internet .safe-pillar-text {
+  margin-bottom: 0;
+  font-size: var(--text-sm);
+}
+
+/* --------------------------------------------------------------------------
+   PART 3: Main Feature Box (Single Photo + Key Habits Card)
+   -------------------------------------------------------------------------- */
+#safe-internet .safe-feature {
+  display: flex;
+  align-items: stretch;
+  gap: var(--space-6);
+  margin-bottom: var(--space-9);
+}
+
+#safe-internet .safe-figure {
+  display: flex;
+  flex: 1 1 var(--split-media);
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+#safe-internet .safe-media {
+  height: var(--media-height);
+  background-image: var(--grad-glow);
+}
+
+#safe-internet .safe-caption {
+  margin-bottom: 0;
+}
+
+#safe-internet .safe-feature-card {
+  display: flex;
+  flex: 1 1 var(--split-content);
+  flex-direction: column;
+  justify-content: center;
+}
+
+#safe-internet .safe-key-list {
+  margin-top: var(--space-4);
+}
+
+/* --------------------------------------------------------------------------
+   PART 4: Everyday Safety Pillars (Section Header + 7-Card Grid)
+   -------------------------------------------------------------------------- */
+#safe-internet .safe-block-header {
+  margin-bottom: var(--space-5);
+}
+
+#safe-internet .safe-block-title {
+  margin-bottom: var(--space-2);
+  font-size: var(--text-2xl);
+}
+
+#safe-internet .safe-block-subtitle {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+#safe-internet .safe-grid {
+  margin-bottom: var(--space-9);
+}
+
+/* --------------------------------------------------------------------------
+   PART 5: Practical Tools (Wi-Fi Checklist + URL Checker)
+   -------------------------------------------------------------------------- */
+#safe-internet .safe-lower {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+  margin-bottom: var(--space-9);
+}
+
+#safe-internet .safe-checklist {
+  margin-top: var(--space-4);
+}
+
+#safe-internet .safe-url-list {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+#safe-internet .safe-url-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: var(--border-width) solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background-color: var(--surface-2);
+}
+
+#safe-internet .safe-url-good {
+  border-color: var(--success-line);
+}
+
+#safe-internet .safe-url-bad {
+  border-color: var(--danger-line);
+}
+
+#safe-internet .safe-url {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+#safe-internet .safe-url-note {
+  margin-bottom: 0;
+  font-size: var(--text-sm);
+}
+
+/* --------------------------------------------------------------------------
+   PART 6: Quick Reference Table (Risky vs. Safe Habit)
+   -------------------------------------------------------------------------- */
+#safe-internet .safe-table-card {
+  padding: var(--space-6);
+}
+
+#safe-internet .safe-table-wrap {
+  overflow-x: auto;
+  border: var(--border-width) solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background-color: var(--surface-2);
+}
+
+#safe-internet .safe-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: var(--text-sm);
+}
+
+#safe-internet .safe-table th,
+#safe-internet .safe-table td {
+  padding: var(--space-4);
+  border-bottom: var(--border-width) solid var(--border-subtle);
+  vertical-align: top;
+}
+
+#safe-internet .safe-table th {
+  background-color: var(--bg-alt);
+  color: var(--accent);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+}
+
+#safe-internet .safe-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+#safe-internet .safe-table tbody tr:hover {
+  background-color: var(--accent-soft);
+}
+
+#safe-internet .safe-table td:first-child {
+  color: var(--text);
+  font-weight: 600;
+}
+
+#safe-internet .safe-table td:nth-child(2) {
+  color: var(--muted);
+}
+
+#safe-internet .safe-table td:nth-child(3) {
+  color: var(--text);
+}
+
+/* --------------------------------------------------------------------------
+   RESPONSIVE RULES — 1024px and 768px only
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  #safe-internet .safe-feature {
+    flex-direction: column;
+  }
+
+  #safe-internet .safe-media {
+    height: var(--media-height-sm);
+  }
+
+  #safe-internet .safe-lower {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  #safe-internet .safe-pillars {
+    grid-template-columns: 1fr;
+  }
+
+  #safe-internet .safe-grid {
+    grid-template-columns: 1fr;
+  }
+}

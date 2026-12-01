@@ -1,0 +1,116 @@
+/* ==========================================================================
+   CyberCompass — Before & After page styles
+   Prefix: before-after-
+   --------------------------------------------------------------------------
+   This file only uses tokens from css/global.css.
+   Every selector starts with #before-after.
+   ========================================================================== */
+
+/* Stack of the 6 member cards */
+#before-after .before-after-members {
+  display: grid;
+  gap: var(--space-7);
+}
+
+#before-after .before-after-member {
+  padding: var(--space-6);
+}
+
+/* Member header: number badge + name + "1 pair" badge */
+#before-after .before-after-member-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+  padding-bottom: var(--space-4);
+  margin-bottom: var(--space-5);
+  border-bottom: var(--border-width) solid var(--border-subtle);
+}
+
+#before-after .before-after-number {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: var(--icon-badge-size);
+  height: var(--icon-badge-size);
+  border: var(--border-width) solid var(--accent-line);
+  border-radius: 50%;
+  background-image: var(--grad-icon);
+  color: var(--accent);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  box-shadow: var(--shadow-badge);
+}
+
+#before-after .before-after-member-copy {
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+#before-after .before-after-member-name {
+  margin-bottom: var(--space-1);
+  font-size: var(--text-xl);
+}
+
+#before-after .before-after-member-meta {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: var(--text-sm);
+}
+
+/* 2-box side-by-side comparison: Before (left) + After (right) */
+#before-after .before-after-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+#before-after .before-after-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: var(--border-width) solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background-color: var(--surface-2);
+}
+
+#before-after .before-after-box--before {
+  border-color: var(--warning-line);
+}
+
+#before-after .before-after-box--after {
+  border-color: var(--success-line);
+}
+
+#before-after .before-after-media {
+  height: var(--media-height);
+  background-image: var(--grad-glow);
+}
+
+#before-after .before-after-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  text-align: center;
+}
+
+#before-after .before-after-file {
+  color: var(--muted);
+  font-size: var(--text-xs);
+  overflow-wrap: anywhere;
+}
+
+/* Responsive rules — 1024px and 768px only */
+@media (max-width: 1024px) {
+  #before-after .before-after-media {
+    height: var(--media-height-sm);
+  }
+}
+
+@media (max-width: 768px) {
+  #before-after .before-after-grid {
+    grid-template-columns: 1fr;
+  }
+}

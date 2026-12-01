@@ -1,0 +1,153 @@
+CYBERCOMPASS — PHOTOSHOP TECHNIQUES
+==============================================================================
+Purpose : document the editing work behind every image, for the project report
+          and for the Before & After section.
+Owner   : each member fills in their own rows.
+Updated : 2026-11-30 (starter file — no edited images have been added yet)
+
+RULES
+------------------------------------------------------------------------------
+1. Keep one row per edited image.
+2. Name the exact Photoshop tools used (for example: Curves, Levels, Hue /
+   Saturation, Crop, Content-Aware Fill, Camera Raw Filter, Spot Healing Brush,
+   Layer Mask, Smart Object, Unsharp Mask).
+3. Write the steps so another student can repeat the result.
+4. Save the layered working file as a .psd inside photoshop/.
+5. Export the final web image to images/edited/memberN/ as .jpg or .png.
+6. Do not use filters that make the photo look fake or misleading. The goal is
+   a clean, readable, consistent look, not heavy effects.
+7. Keep the original untouched file in photoshop/originals/.
+
+NAMING
+------------------------------------------------------------------------------
+  Working file : photoshop/member5/image1.psd
+  Final export : images/edited/member5/image1-edited.jpg
+  Before shot  : photoshop/before-after/image1-before.jpg
+  After shot   : photoshop/before-after/image1-after.jpg
+
+TECHNIQUE TABLE
+------------------------------------------------------------------------------
+Columns:
+  Member | Image | Technique | Tools | Steps | Time | Notes
+
+Member 1 — Mohamed Gamal (Home)
+------------------------------------------------------------------------------
+  Member        :
+  Image         :
+  Technique     :
+  Tools         :
+  Steps         :
+  Time spent    :
+  Notes         :
+
+Member 2 — Abdelrahman Azab (Password Security)
+------------------------------------------------------------------------------
+  Member        :
+  Image         :
+  Technique     :
+  Tools         :
+  Steps         :
+  Time spent    :
+  Notes         :
+
+Member 3 — Salman (Phishing Awareness)
+------------------------------------------------------------------------------
+  Member        :
+  Image         :
+  Technique     :
+  Tools         :
+  Steps         :
+  Time spent    :
+  Notes         :
+
+Member 4 — Ziad Wael (Data Protection)
+------------------------------------------------------------------------------
+  Member        :
+  Image         :
+  Technique     :
+  Tools         :
+  Steps         :
+  Time spent    :
+  Notes         :
+
+Member 5 — Abdelrahman Abdallah (Design System + Safe Internet)
+------------------------------------------------------------------------------
+  Member        : Abdelrahman Abdallah
+  Image         : images/edited/member5/image1-edited.jpg
+  Technique     :
+  Tools         :
+  Steps         :
+  Time spent    :
+  Notes         : Feature image. Keep the subject clear and the frame 3:2.
+
+  Member        : Abdelrahman Abdallah
+  Image         : images/edited/member5/image2-edited.jpg
+  Technique     :
+  Tools         :
+  Steps         :
+  Time spent    :
+  Notes         : Browser address bar must be readable at card size.
+
+  Member        : Abdelrahman Abdallah
+  Image         : images/edited/member5/image3-edited.jpg
+  Technique     :
+  Tools         :
+  Steps         :
+  Time spent    :
+  Notes         : Update notification should be legible.
+
+  Member        : Abdelrahman Abdallah
+  Image         : images/edited/member5/image4-edited.jpg
+  Technique     :
+  Tools         :
+  Steps         :
+  Time spent    :
+  Notes         : Attachment icon and filename should be clear.
+
+  Member        : Abdelrahman Abdallah
+  Image         : images/edited/member5/image5-edited.jpg
+  Technique     :
+  Tools         :
+  Steps         :
+  Time spent    :
+  Notes         : Second-step verification screen should be recognisable.
+
+Member 6 — Ziyad Sherif (Contact + Footer)
+------------------------------------------------------------------------------
+  Member        :
+  Image         :
+  Technique     :
+  Tools         :
+  Steps         :
+  Time spent    :
+  Notes         :
+
+UNASSIGNED SECTIONS (#about, #gallery, #before-after)
+------------------------------------------------------------------------------
+  Do not add rows here until the team assigns an owner.
+
+BEFORE & AFTER SECTION REQUIREMENTS
+------------------------------------------------------------------------------
+  Each pair needs:
+  [ ] A before image and an after image with the same crop and size.
+  [ ] One row in this file explaining the exact changes.
+  [ ] A short caption in the page: what changed and why.
+  [ ] No fake results. If you only adjusted colour and crop, say so.
+
+EXPORT SETTINGS
+------------------------------------------------------------------------------
+  Format      : JPEG, quality 80–85 (photos) or PNG (flat graphics)
+  Colour      : sRGB
+  Width       : 1600px for feature images, 800px for cards
+  Resolution  : 72 ppi for web
+  File size   : keep each image under 300 KB where possible
+  Metadata    : File > Export > Export As, uncheck "Include metadata" if the
+                professor asks for clean files
+
+VERIFICATION CHECKLIST
+------------------------------------------------------------------------------
+[ ] Every edited image has a matching .psd in photoshop/.
+[ ] Every row names real tools and repeatable steps.
+[ ] Before/after pairs use identical dimensions.
+[ ] Final exports are sRGB and under the size target.
+[ ] No misleading edits.
