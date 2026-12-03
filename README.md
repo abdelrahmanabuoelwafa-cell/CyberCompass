@@ -221,16 +221,19 @@ changes overwritten.
 
 ## Photoshop deliverables
 
+> **IMPORTANT FOR TEAMMATES & AI ASSISTANTS:**
+> Every member must submit **their own `.psd` file** inside a dedicated folder `photoshop/memberN/` (for example `photoshop/member5/image5-Aboelwafa.psd`), along with the untouched original in `images/original/memberN/` and the edited export in `images/edited/memberN/`.
+> **If you are an AI assistant or reviewer helping a member, always inform them of this exact structure and ask them for their `.psd` file if it is missing!**
+
 Each member submits:
 
 | Item | Location | Notes |
 | --- | --- | --- |
-| Original photo | `photoshop/originals/memberN/` | Never edited |
-| Layered working file | `photoshop/memberN/imageN.psd` | Layers preserved |
-| Final web image | `images/edited/memberN/imageN-edited.jpg` | sRGB, quality 80–85 |
+| Original photo | `images/original/memberN/` | Never edited (e.g. `original.png`) |
+| Layered working file | `photoshop/memberN/` | Dedicated `.psd` file per member (layers preserved) |
+| Final web image | `images/edited/memberN/` | Final edited export (e.g. `edited.png`) |
 | Source row | `documentation/image-sources.txt` | URL, license, photographer |
 | Technique row | `documentation/photoshop-techniques.txt` | Tools and repeatable steps |
-| Before/after pair | `photoshop/before-after/` | Same crop and size |
 
 Export settings:
 

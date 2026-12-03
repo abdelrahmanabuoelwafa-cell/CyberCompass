@@ -94,6 +94,7 @@ Any match is a bug unless it is inside `:root` in `css/global.css`.
 - Images have `alt`, `width`, `height`, `loading`, `decoding`.
 - Sources and Photoshop notes are documented.
 - The page still works with CSS-only navigation and no JavaScript.
+- **PSD Check (MANDATORY FOR ANY AI OR TEAMMATE):** Every member must have their own layered `.psd` file in `photoshop/memberN/` (for example `photoshop/member5/image5-Aboelwafa.psd`), their original photo in `images/original/memberN/`, and their edited image in `images/edited/memberN/`. Whenever a member works on or submits a section, **always remind them of this folder structure and explicitly ask them for their `.psd` file** if it is not already in `photoshop/memberN/`.
 
 ## Open decisions
 

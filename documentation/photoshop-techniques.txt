@@ -73,44 +73,23 @@ Member 4 — Ziad Wael (Data Protection)
 Member 5 — Abdelrahman Abdallah (Design System + Safe Internet)
 ------------------------------------------------------------------------------
   Member        : Abdelrahman Abdallah
-  Image         : images/edited/member5/image1-edited.jpg
-  Technique     :
-  Tools         :
-  Steps         :
-  Time spent    :
-  Notes         : Feature image. Keep the subject clear and the frame 3:2.
-
-  Member        : Abdelrahman Abdallah
-  Image         : images/edited/member5/image2-edited.jpg
-  Technique     :
-  Tools         :
-  Steps         :
-  Time spent    :
-  Notes         : Browser address bar must be readable at card size.
-
-  Member        : Abdelrahman Abdallah
-  Image         : images/edited/member5/image3-edited.jpg
-  Technique     :
-  Tools         :
-  Steps         :
-  Time spent    :
-  Notes         : Update notification should be legible.
-
-  Member        : Abdelrahman Abdallah
-  Image         : images/edited/member5/image4-edited.jpg
-  Technique     :
-  Tools         :
-  Steps         :
-  Time spent    :
-  Notes         : Attachment icon and filename should be clear.
-
-  Member        : Abdelrahman Abdallah
-  Image         : images/edited/member5/image5-edited.jpg
-  Technique     :
-  Tools         :
-  Steps         :
-  Time spent    :
-  Notes         : Second-step verification screen should be recognisable.
+  Original      : images/original/member5/original.png
+  PSD           : photoshop/member5/image5-Aboelwafa.psd
+  Image         : images/edited/member5/edited.png
+  Technique     : Framing, exposure/contrast boost, and cyber-blue color grading
+  Tools         : Crop Tool (C), Brightness/Contrast Adjustment Layer,
+                  Color Balance Adjustment Layer, Hue/Saturation Adjustment Layer
+  Steps         : 1. Open original.png and apply Crop Tool (C) to focus on the
+                     subject and remove distracting background edges.
+                  2. Add Layer > New Adjustment Layer > Brightness/Contrast
+                     (Brightness +10, Contrast +15) to clarify details.
+                  3. Add Layer > New Adjustment Layer > Color Balance
+                     (Cyan-Red -15, Yellow-Blue +20) for a cool cyber-blue tone.
+                  4. Add Layer > New Adjustment Layer > Hue/Saturation to
+                     balance saturation (+10) with the dark navy UI palette.
+                  5. Save layered working file as image5-Aboelwafa.psd and
+                     export final web image as edited.png.
+  Notes         : Layered Adjustment Layers preserved in image5-Aboelwafa.psd.
 
 Member 6 — Ziyad Sherif (Contact + Footer)
 ------------------------------------------------------------------------------
