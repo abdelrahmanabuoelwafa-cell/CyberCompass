@@ -24,23 +24,28 @@ Columns:
 
 Member 1 — Mohamed Gamal (Home)
 ------------------------------------------------------------------------------
-  Member            :
+  Member            : Mohamed Gamal
   Section           : #home
-  File              :
-  Source URL        :
-  License           :
-  Photographer      :
-  Date downloaded   :
-  Notes             :
+  File              : images/edited/member1/image1-edited.jpg
+  Source URL        : https://commons.wikimedia.org/wiki/File:Hands_are_typing_on_a_laptop_keyboard_while_a_clock_rests_next_to_the_device.jpg
+  License           : CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  Photographer      : Shixart1985 (via Wikimedia Commons)
+  Date downloaded   : 2026-12-05
+  Notes             : Feature image: hands typing on a laptop with a clock beside it —
+                    "every second counts" fits the Home / Introduction message.
+                    Attribution is required: "Photo: Shixart1985 / CC BY 2.0".
+                    No faces, no logos, no personal data.
 
-  Member            :
+  Member            : Mohamed Gamal
   Section           : #home
-  File              :
-  Source URL        :
-  License           :
-  Photographer      :
-  Date downloaded   :
-  Notes             :
+  File              : images/edited/member1/image2-edited.jpg
+  Source URL        : https://commons.wikimedia.org/wiki/File:Hand-laptop-notebook-typing_(23698140194).jpg
+  License           : CC0 1.0 public domain dedication (no attribution required)
+  Photographer      : www.Pixel.la Free Stock Photos (via Wikimedia Commons)
+  Date downloaded   : 2026-12-05
+  Notes             : Card image: a hand typing on a laptop keyboard — focus and
+                    attention for the Introduction cards. CC0, no credit needed.
+                    No faces, no logos, no personal data.
 
 Member 2 — Abdelrahman Azab (Password Security)
 ------------------------------------------------------------------------------

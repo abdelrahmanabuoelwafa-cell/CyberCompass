@@ -32,13 +32,51 @@ Columns:
 
 Member 1 — Mohamed Gamal (Home)
 ------------------------------------------------------------------------------
-  Member        :
-  Image         :
-  Technique     :
-  Tools         :
-  Steps         :
-  Time spent    :
-  Notes         :
+  Member        : Mohamed Gamal
+  Image         : images/edited/member1/image1-edited.jpg
+  Technique     : Resize to web width, contrast lift, cool colour balance, saturation
+                  boost and light sharpening (colour-only edit, no crop)
+  Tools         : Image Size, Convert to Profile (sRGB), Brightness/Contrast Adjustment Layer,
+                  Color Balance Adjustment Layer, Hue/Saturation Adjustment Layer,
+                  Filter > Sharpen > Unsharp Mask, File > Export As (JPEG)
+  Steps         : 1. Open the untouched original (6016 x 4016 px) and duplicate it.
+                  2. Image > Image Size: fit to 1600 px wide (72 ppi, Bicubic Sharper). Keep the
+                     whole frame, no crop, so the before/after pair matches exactly.
+                  3. Edit > Convert to Profile > sRGB IEC61966-2.1 for consistent web colour.
+                  4. Layer > New Adjustment Layer > Brightness/Contrast: Brightness +6, Contrast +10.
+                  5. Layer > New Adjustment Layer > Color Balance: Cyan-Red -4, Yellow-Blue +6
+                     (cooler, less orange cast under the warm indoor light).
+                  6. Layer > New Adjustment Layer > Hue/Saturation: Saturation +10.
+                  7. Filter > Sharpen > Unsharp Mask: Amount 60%, Radius 1.0 px, Threshold 3.
+                  8. Save the layered file as images/PSD/member1/image1.psd.
+                  9. File > Export As > JPEG: quality 82, sRGB, 72 ppi, metadata off ->
+                     images/edited/member1/image1-edited.jpg (1600 px wide, 244 KB).
+  Time spent    : 30 minutes
+  Notes         : Only colour, contrast and sharpening changed. No crop, no retouching, nothing
+                  removed or added. Each stage is kept as its own layer in image1.psd.
+
+  Member        : Mohamed Gamal
+  Image         : images/edited/member1/image2-edited.jpg
+  Technique     : Resize to card width, contrast lift, cool colour balance, saturation
+                  boost and light sharpening (colour-only edit, no crop)
+  Tools         : Image Size, Convert to Profile (sRGB), Brightness/Contrast Adjustment Layer,
+                  Color Balance Adjustment Layer, Hue/Saturation Adjustment Layer,
+                  Filter > Sharpen > Unsharp Mask, File > Export As (JPEG)
+  Steps         : 1. Open the untouched original (4928 x 3264 px) and duplicate it.
+                  2. Image > Image Size: fit to 800 px wide (72 ppi, Bicubic Sharper). Keep the
+                     whole frame, no crop, so the before/after pair matches exactly.
+                  3. Edit > Convert to Profile > sRGB IEC61966-2.1 for consistent web colour.
+                  4. Layer > New Adjustment Layer > Brightness/Contrast: Brightness +9, Contrast +12.
+                  5. Layer > New Adjustment Layer > Color Balance: Cyan-Red -4, Yellow-Blue +6
+                     (cooler, less orange cast under the warm indoor light).
+                  6. Layer > New Adjustment Layer > Hue/Saturation: Saturation +8.
+                  7. Filter > Sharpen > Unsharp Mask: Amount 60%, Radius 1.0 px, Threshold 3.
+                  8. Save the layered file as images/PSD/member1/image2.psd.
+                  9. File > Export As > JPEG: quality 82, sRGB, 72 ppi, metadata off ->
+                     images/edited/member1/image2-edited.jpg (800 px wide, 42 KB).
+  Time spent    : 20 minutes
+  Notes         : Same recipe as image1, tuned for the smaller card size. No crop, no
+                  retouching. Each stage is kept as its own layer in image2.psd.
 
 Member 2 — Abdelrahman Azab (Password Security)
 ------------------------------------------------------------------------------
