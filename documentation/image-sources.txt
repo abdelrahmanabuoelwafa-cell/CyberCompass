@@ -151,14 +151,15 @@ Member 5 — Abdelrahman Abdallah (Design System + Safe Internet)
 
 Member 6 — Ziyad Sherif (Contact + Footer)
 ------------------------------------------------------------------------------
-  Member            :
+  Member            : Ziyad Sherif
   Section           : #contact
-  File              :
-  Source URL        :
-  License           :
-  Photographer      :
-  Date downloaded   :
-  Notes             :
+  File              : images/edited/member6/contactus/contact.png
+  Source URL        : [Add direct source URL]
+  License           : [Add license]
+  Photographer      : [Add illustrator / author]
+  Date downloaded   : 2026-12-05
+  Notes             : Contact page hero graphic (757x264 transparent PNG, 69,012 bytes).
+                      Original: images/original/member6/contact-before/images.jpeg.
 
 UNASSIGNED SECTIONS (#about, #gallery, #before-after)
 ------------------------------------------------------------------------------
