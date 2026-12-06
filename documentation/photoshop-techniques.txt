@@ -131,13 +131,22 @@ Member 5 — Abdelrahman Abdallah (Design System + Safe Internet)
 
 Member 6 — Ziyad Sherif (Contact + Footer)
 ------------------------------------------------------------------------------
-  Member        :
-  Image         :
-  Technique     :
-  Tools         :
-  Steps         :
-  Time spent    :
-  Notes         :
+  Member        : Ziyad Sherif
+  Original      : images/original/member6/contact-before/images.jpeg
+  PSD           : images/PSD/member6/images.psd
+  Image         : images/edited/member6/contactus/contact.png
+  Technique     : Background removal (transparency) and black-and-white / grayscale conversion
+  Tools         : Background selection/removal, Grayscale / Desaturate adjustment, Export As (PNG)
+  Steps         : 1. Open images.jpeg (757x264) in Photoshop.
+                  2. Remove the solid white background around the hand and lettering to create
+                     a transparent canvas.
+                  3. Convert / desaturate the blue text, marker, and hand tones to grayscale.
+                  4. Save working file to images/PSD/member6/images.psd.
+                  5. Export final transparent PNG (757x264, 69,012 bytes) to
+                     images/edited/member6/contactus/contact.png.
+  Time spent    : [Add time spent]
+  Notes         : Current images.psd contains a single Background layer; re-save with
+                  unflattened layers if required for final PSD submission.
 
 UNASSIGNED SECTIONS (#about, #gallery, #before-after)
 ------------------------------------------------------------------------------

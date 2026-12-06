@@ -1,11 +1,11 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <title>Contact â€” CyberCompass</title>
-  <meta name="description" content="Contact the CyberCompass team.">
+  <title>Contact &mdash; CyberCompass</title>
+  <meta name="description" content="Contact the CyberCompass student team with questions, topic suggestions, or feedback on our cybersecurity awareness guide.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,6 +18,9 @@
 
 <a class="skip-link" href="#main-content">Skip to content</a>
 
+<!-- ============================================================
+     NAVBAR — Shared navigation bar across all pages
+     ============================================================ -->
 <header class="navbar">
   <div class="container navbar-inner">
     <a class="brand" href="../home.html">
@@ -55,32 +58,276 @@
 </header>
 
 <main id="main-content">
-  <!-- 09 / CONTACT â€” Owner: Ziyad Sherif -->
-  <section id="contact" class="page-head contact-head" aria-labelledby="contact-title">
+  <!-- ============================================================
+       PART 1: Page Hero Header (Title + Image Placeholder)
+       Owner: Ziyad Sherif
+       ============================================================ -->
+  <section class="page-head contact-head" aria-labelledby="contact-title">
     <div class="section-glow" aria-hidden="true"></div>
     <div class="container page-head-inner">
       <div class="page-head-copy">
         <span class="eyebrow">09 / CONTACT</span>
         <h1 id="contact-title" class="page-head-title">Contact <span class="page-head-title-accent">CyberCompass</span></h1>
         <p class="page-head-text">
-          Reserved for Ziyad Sherif's Contact content.
+          Have a question about everyday online safety, want to suggest a new guide topic, or
+          spotted something we can explain more clearly? Reach out to the student team behind
+          CyberCompass.
+        </p>
+        <div class="page-head-actions">
+          <a class="btn btn-primary" href="#contact-form">Open the form</a>
+          <a class="btn btn-secondary" href="#contact-faq">Read quick answers</a>
+        </div>
+      </div>
+
+      <div class="hero-media contact-hero-media fade-up delay-2">
+        <img
+          class="contact-hero-img"
+          src="../images/edited/member6/contactus/images.jpg"
+          alt="Grayscale photo of a hand holding a marker underlining the words Contact Us"
+          width="757"
+          height="264"
+          loading="eager"
+          decoding="async"
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PART 2 & 3: Contact Channels + Message Form & Guidelines
+       Prefix: contact-
+       ============================================================ -->
+  <section id="contact" class="section contact-section" aria-labelledby="contact-channels-title">
+    <div class="section-glow" aria-hidden="true"></div>
+    <div class="container">
+
+      <div class="section-title">
+        <span class="eyebrow">GET IN TOUCH</span>
+        <h2 id="contact-channels-title">Ways to reach the team</h2>
+        <p class="section-subtitle">
+          Choose the option that best matches your question or feedback. All addresses below use
+          example domains for our course demonstration.
         </p>
       </div>
 
-      <div class="hero-media fade-up delay-2" role="img" aria-label="Placeholder for section image">
-        <div class="hero-placeholder">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-            <rect x="3" y="4" width="18" height="16" rx="2" />
-            <circle cx="8.5" cy="9.5" r="1.5" />
-            <path d="M21 16l-5-5-6 6-3-3-4 4" />
-          </svg>
-          <p class="hero-placeholder-title">Section image placeholder</p>
-          <p class="hero-placeholder-text">Replace this block with your edited image from images/edited/ and keep the glowing frame.</p>
-        </div>
-      </div>    </div>
+      <div class="card-grid contact-channels">
+        <article class="card contact-channel-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="M3 7l9 6 9-6" />
+            </svg>
+          </div>
+          <h3 class="contact-card-title">General inquiries</h3>
+          <p class="contact-card-text">
+            Questions about our university project, how our guides are structured, or where to
+            find a specific topic on the site.
+          </p>
+          <code class="code contact-address">team@cybercompass.example</code>
+        </article>
+
+        <article class="card contact-channel-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+          </div>
+          <h3 class="contact-card-title">Topic suggestions</h3>
+          <p class="contact-card-text">
+            Ideas for new beginner-friendly checklists, clearer examples, or everyday digital
+            habits you would like us to cover next.
+          </p>
+          <code class="code contact-address">topics@cybercompass.example</code>
+        </article>
+
+        <article class="card contact-channel-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 8v4" />
+              <circle cx="12" cy="16" r="0.5" fill="currentColor" />
+            </svg>
+          </div>
+          <h3 class="contact-card-title">Site feedback</h3>
+          <p class="contact-card-text">
+            Spotted a broken link, layout issue, or unclear explanation? Let us know which page
+            you were viewing so we can review it.
+          </p>
+          <code class="code contact-address">feedback@cybercompass.example</code>
+        </article>
+      </div>
+
+      <div class="contact-layout">
+        <form id="contact-form" class="card contact-form" action="#" method="post" aria-labelledby="contact-form-title">
+          <div class="contact-form-head">
+            <h2 id="contact-form-title" class="contact-form-title">Send a message</h2>
+            <p class="contact-form-subtitle">
+              Fill out the fields below to draft a question or comment for the CyberCompass team.
+            </p>
+          </div>
+
+          <div class="contact-notice" role="note">
+            <span class="badge">Static demo</span>
+            <p class="contact-notice-text">
+              This site uses HTML5 and CSS3 only, so this static form does not send email. It
+              demonstrates accessible form layout and controls for our university project.
+            </p>
+          </div>
+
+          <div class="form-grid contact-form-grid">
+            <div class="field">
+              <label for="contact-name">
+                Full name <span class="contact-required" aria-hidden="true">*</span>
+              </label>
+              <input
+                id="contact-name"
+                class="contact-input"
+                name="name"
+                type="text"
+                placeholder="Your name"
+                autocomplete="name"
+                enterkeyhint="next"
+                required
+              >
+            </div>
+
+            <div class="field">
+              <label for="contact-email">
+                Email address <span class="contact-required" aria-hidden="true">*</span>
+              </label>
+              <input
+                id="contact-email"
+                class="contact-input"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                autocorrect="off"
+                autocapitalize="none"
+                spellcheck="false"
+                enterkeyhint="next"
+                required
+              >
+            </div>
+
+            <div class="field full">
+              <label for="contact-topic">Topic</label>
+              <select id="contact-topic" class="contact-select" name="topic">
+                <option value="general">General question</option>
+                <option value="passwords">Password security</option>
+                <option value="phishing">Phishing awareness</option>
+                <option value="data">Data protection</option>
+                <option value="safe-internet">Safe internet habits</option>
+                <option value="feedback">Website feedback</option>
+              </select>
+            </div>
+
+            <div class="field full">
+              <label for="contact-message">
+                Message <span class="contact-required" aria-hidden="true">*</span>
+              </label>
+              <p id="contact-message-hint" class="contact-hint">
+                Keep your note short and never include real passwords or sensitive personal data.
+              </p>
+              <textarea
+                id="contact-message"
+                class="contact-textarea"
+                name="message"
+                placeholder="Write your question, topic suggestion, or feedback here..."
+                aria-describedby="contact-message-hint"
+                minlength="10"
+                maxlength="1000"
+                required
+              ></textarea>
+            </div>
+
+            <div class="field full contact-actions">
+              <button class="btn btn-primary" type="submit">Send message</button>
+              <button class="btn btn-secondary" type="reset">Clear form</button>
+            </div>
+          </div>
+        </form>
+
+        <aside class="contact-aside" aria-label="Contact guidelines and project details">
+          <div class="card contact-info-card">
+            <h3 class="contact-card-title">Helpful details to include</h3>
+            <p class="contact-card-text">
+              A little context helps us point you to the right guide quickly.
+            </p>
+            <ul class="check-list contact-list" role="list">
+              <li>Mention the page or topic your question relates to.</li>
+              <li>Share the device or browser name if reporting a layout issue.</li>
+              <li>Use sample domains such as <code class="code">example.com</code> for URL examples.</li>
+              <li>Keep each message focused on one question or suggestion.</li>
+            </ul>
+          </div>
+
+          <div class="card contact-info-card">
+            <h3 class="contact-card-title">Keep private details out</h3>
+            <p class="contact-card-text">
+              Follow everyday security habits whenever you fill out a web form.
+            </p>
+            <ul class="cross-list contact-list" role="list">
+              <li>Never type real passwords, PINs, or recovery codes.</li>
+              <li>Avoid entering national ID numbers or banking information.</li>
+              <li>Do not paste private links or suspicious email attachments.</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PART 4: Common Questions
+       ============================================================ -->
+  <section id="contact-faq" class="section section--alt contact-faq-section" aria-labelledby="contact-faq-title">
+    <div class="section-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-title">
+        <span class="eyebrow">QUICK ANSWERS</span>
+        <h2 id="contact-faq-title">Common questions</h2>
+        <p class="section-subtitle">
+          A few brief notes about how the CyberCompass project works and where to go next.
+        </p>
+      </div>
+
+      <div class="card-grid contact-faq-grid">
+        <article class="card contact-faq-card">
+          <span class="badge contact-faq-badge">Project</span>
+          <h3 class="contact-card-title">Does this form send an email?</h3>
+          <p class="contact-card-text">
+            No. CyberCompass is built strictly with HTML5 and CSS3 for a university course, so
+            the form is a static visual demonstration with no backend server.
+          </p>
+        </article>
+
+        <article class="card contact-faq-card">
+          <span class="badge contact-faq-badge">Team</span>
+          <h3 class="contact-card-title">Who maintains CyberCompass?</h3>
+          <p class="contact-card-text">
+            A six-student university team created this site to share calm, beginner-friendly
+            advice on passwords, phishing, data protection, and safe browsing.
+          </p>
+        </article>
+
+        <article class="card contact-faq-card">
+          <span class="badge contact-faq-badge">Guides</span>
+          <h3 class="contact-card-title">Where should a beginner start?</h3>
+          <p class="contact-card-text">
+            Visit the <a href="safe-internet.html">Safe Internet</a> guide for everyday browsing
+            habits, or explore <a href="password.html">Password Security</a> for account basics.
+          </p>
+        </article>
+      </div>
+    </div>
   </section>
 </main>
 
+<!-- ============================================================
+     FOOTER — Shared footer across all pages
+     ============================================================ -->
 <footer class="footer">
   <div class="container">
     <div class="footer-grid">
@@ -122,7 +369,7 @@
     </div>
 
     <div class="footer-bottom">
-      <span>Â© 2026 CyberCompass. A student-built awareness project.</span>
+      <span>&copy; 2026 CyberCompass. A student-built awareness project.</span>
       <span>Navigate the digital world safely.</span>
     </div>
   </div>
