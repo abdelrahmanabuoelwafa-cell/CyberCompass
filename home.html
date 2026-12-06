@@ -1,15 +1,12 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <title>CyberCompass â€” Navigate the digital world safely</title>
-  <meta name="description" content="CyberCompass is a student-built guide to safer passwords, phishing awareness, data protection, and everyday internet safety.">
+  <title>CyberCompass - Navigate the digital world safely</title>
+  <meta name="description" content="CyberCompass is a student-built guide to everyday cybersecurity: password security, phishing awareness, data protection, and safer internet habits.">
 
-  <!-- Optional Google Fonts: confirm with the professor that external fonts are allowed.
-       If they are not allowed, remove these three lines. The site falls back to
-       'Poppins', 'Segoe UI', Arial, sans-serif from css/global.css. -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -21,6 +18,9 @@
 
 <a class="skip-link" href="#main-content">Skip to content</a>
 
+<!-- ============================================================
+     NAVBAR - Shared navigation bar across all pages
+     ============================================================ -->
 <header class="navbar">
   <div class="container navbar-inner">
     <a class="brand" href="home.html">
@@ -59,41 +59,206 @@
 
 <main id="main-content">
 
-  <!-- 01 / HOME â€” Content owner: Mohamed Gamal.
-       Edit your final Home content here and add your styles in css/home.css. -->
-  <section id="home" class="section hero" aria-labelledby="home-title">
+  <!-- ============================================================
+       01 / HOME + INTRODUCTION
+       Owner: Mohamed Gamal
+       Prefix: home-
+       Structure:
+         1. Hero: what the site is and where to start
+         2. Introduction: the everyday case for small habits
+         3. What you will find here: the four topic sections
+       ============================================================ -->
+  <section id="home" class="hero" aria-labelledby="home-title">
     <div class="container hero-inner">
       <div class="hero-copy fade-up">
         <span class="hero-badge">
           <span class="hero-badge-dot" aria-hidden="true"></span>
-          A student-built guide
+          01 / Home + Introduction
         </span>
         <h1 id="home-title" class="hero-title">Navigate the digital world <span class="hero-title-accent">safely</span>.</h1>
         <p class="hero-text">
-          CyberCompass is a clear, practical guide to safer passwords, smarter browsing, and
-          everyday digital habits. No jargon and no fear â€” just simple steps you can use today.
+          CyberCompass is a student-built guide to the everyday side of cybersecurity: the
+          passwords you choose, the links you click, the data you hand over, and the networks you
+          join. No jargon and no scare stories, just habits you can start using today.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="pages/about.html">Explore the guide</a>
-          <a class="btn btn-secondary" href="pages/safe-internet.html">Check your habits</a>
+          <a class="btn btn-primary" href="pages/safe-internet.html">Start with safe internet</a>
+          <a class="btn btn-secondary" href="#what-you-will-find">See what is inside</a>
         </div>
       </div>
 
-      <div class="hero-media fade-up delay-2" role="img" aria-label="Placeholder for the CyberCompass hero image">
-        <div class="hero-placeholder">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-            <circle cx="12" cy="12" r="9" />
-            <path d="M15.5 8.5l-2 5-5 2 2-5 5-2z" />
-          </svg>
-          <p class="hero-placeholder-title">Hero image placeholder</p>
-          <p class="hero-placeholder-text">Member 1 (Mohamed Gamal): replace this block with a local image from images/edited/member1/ and keep the glowing frame.</p>
-        </div>
+      <!-- Hero visual: the only web-ready photo already in the repo, held in the
+           shared .hero-media frame so it crops instead of stretching. -->
+      <div class="hero-media fade-up delay-2">
+        <img
+          class="home-hero-img"
+          src="images/image_for_page/safe.jpg"
+          alt="A laptop on a cafe table with a glowing shield, padlock, and Wi-Fi symbol rising from the screen"
+          width="1792"
+          height="1024"
+          decoding="async"
+        >
       </div>
     </div>
   </section>
 
+  <!-- ============================================================
+       INTRODUCTION - why everyday habits matter
+       ============================================================ -->
+  <section id="introduction" class="section home-intro" aria-labelledby="introduction-title">
+    <div class="section-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-title">
+        <span class="eyebrow">Introduction</span>
+        <h2 id="introduction-title">Most accounts are lost to small habits, not clever attacks</h2>
+        <p class="section-subtitle">
+          A reused password, a rushed click on a login link, an update postponed for a month.
+          Those ordinary moments decide how safe you are far more often than any technical trick.
+        </p>
+      </div>
+
+      <div class="home-intro-grid">
+        <div class="home-intro-copy">
+          <p class="home-intro-text">
+            Cybersecurity is usually explained as a technical problem that only specialists can
+            follow. In daily life it looks much simpler. It is the decision to use a different
+            password for your email than for a shopping site. It is the two seconds you spend
+            reading a web address before typing a password. It is choosing your mobile hotspot
+            instead of café Wi-Fi for banking.
+          </p>
+          <p class="home-intro-text">
+            This guide takes the four situations that cause most everyday trouble and explains each
+            one in plain language: <strong>passwords</strong>, <strong>phishing</strong>,
+            <strong>personal data</strong>, and <strong>safe internet habits</strong>. Every section
+            keeps the same shape, so you can read one in five minutes and leave with something you
+            can act on.
+          </p>
+          <p class="home-intro-text home-intro-note">
+            CyberCompass is a student project for a university course. The advice is general and
+            beginner-friendly, and it does not replace your school's or employer's own security
+            rules.
+          </p>
+        </div>
+
+        <aside class="card home-intro-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" />
+              <path d="M9 12l2 2 4-4" />
+            </svg>
+          </div>
+          <h3>Three habits that prevent most of it</h3>
+          <ul class="check-list home-intro-list" role="list">
+            <li>One unique password per important account, kept in a password manager.</li>
+            <li>Read the domain name before you sign in, and slow down when a message pushes you to hurry.</li>
+            <li>Turn on automatic updates and two-step verification wherever they are offered.</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WHAT YOU WILL FIND HERE - the four topic sections
+       ============================================================ -->
+  <section id="what-you-will-find" class="section section--alt home-find" aria-labelledby="what-you-will-find-title">
+    <div class="section-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-title">
+        <span class="eyebrow">02 / What you will find here</span>
+        <h2 id="what-you-will-find-title">Four sections, one habit each</h2>
+        <p class="section-subtitle">
+          Start with the situation that sounds most like your week, or read them in order.
+        </p>
+      </div>
+
+      <div class="card-grid home-find-grid">
+        <article class="card home-find-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <rect x="4" y="10" width="16" height="10" rx="2" />
+              <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+              <path d="M12 14v2" />
+            </svg>
+          </div>
+          <h3>Password security</h3>
+          <p>
+            Why length and uniqueness protect you more than clever symbols, and how a password
+            manager removes the memory problem entirely.
+          </p>
+          <a class="home-find-link" href="pages/password.html">Read password security</a>
+        </article>
+
+        <article class="card home-find-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <path d="M3 6h18v12H3z" />
+              <path d="M3 7l9 6 9-6" />
+            </svg>
+          </div>
+          <h3>Phishing awareness</h3>
+          <p>
+            How to read a message before you trust it: the sender, the link, the sense of urgency,
+            and the thing it is asking you to do.
+          </p>
+          <a class="home-find-link" href="pages/phishing.html">Read phishing awareness</a>
+        </article>
+
+        <article class="card home-find-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <ellipse cx="12" cy="6" rx="7" ry="3" />
+              <path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6" />
+              <path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6" />
+            </svg>
+          </div>
+          <h3>Data protection</h3>
+          <p>
+            What you hand over when you install an app or fill in a form, which of it is worth
+            keeping private, and how to keep the list short.
+          </p>
+          <a class="home-find-link" href="pages/data-protection.html">Read data protection</a>
+        </article>
+
+        <article class="card home-find-card">
+          <div class="icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M3 12h18" />
+              <path d="M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9S9.5 5.5 12 3z" />
+            </svg>
+          </div>
+          <h3>Safe internet</h3>
+          <p>
+            Everyday browsing, public Wi-Fi, downloads, and the account settings that lock things
+            down once instead of every time.
+          </p>
+          <a class="home-find-link" href="pages/safe-internet.html">Read safe internet</a>
+        </article>
+      </div>
+
+      <div class="card home-more">
+        <div class="home-more-copy">
+          <h3>Also in the project</h3>
+          <p class="home-more-text">
+            The rest of the site covers the team behind the guide, the photos we edited for it, and
+            a way to reach us with a question.
+          </p>
+        </div>
+        <ul class="home-more-links" role="list">
+          <li><a class="home-more-link" href="pages/about.html">About the project</a></li>
+          <li><a class="home-more-link" href="pages/gallery.html">Gallery</a></li>
+          <li><a class="home-more-link" href="pages/before-after.html">Before and after</a></li>
+          <li><a class="home-more-link" href="pages/contact.html">Contact the team</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
 </main>
 
+<!-- ============================================================
+     FOOTER - Shared footer across all pages
+     ============================================================ -->
 <footer class="footer">
   <div class="container">
     <div class="footer-grid">
@@ -135,7 +300,7 @@
     </div>
 
     <div class="footer-bottom">
-      <span>Â© 2026 CyberCompass. A student-built awareness project.</span>
+      <span>&copy; 2026 CyberCompass. A student-built awareness project.</span>
       <span>Navigate the digital world safely.</span>
     </div>
   </div>
