@@ -41,11 +41,5 @@ CSS3, and Adobe Photoshop.
   css/                        Global design system + per-page stylesheets
   images/original/            Unedited original photos
   images/edited/              Final web-ready edited photos
-  photoshop/memberN/          Dedicated folder for each member's editable .psd file
+  images/PSD/memberN/         Dedicated folder for each member's editable .psd file
   documentation/              Image sources and Photoshop technique notes
-
-NOTE FOR TEAMMATES & AI ASSISTANTS:
-  Every member must place their .psd file in photoshop/memberN/ (e.g.
-  photoshop/member5/image5-Aboelwafa.psd), original image in
-  images/original/memberN/, and edited image in images/edited/memberN/.
-  Always remind each member of this and ask them for their .psd file!
