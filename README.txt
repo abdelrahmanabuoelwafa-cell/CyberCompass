@@ -21,6 +21,7 @@ CSS3, and Adobe Photoshop.
 3. PHOTOSHOP TECHNIQUES USED (at least 3 across the project)
 ------------------------------------------------------------------------------
   - Crop Tool (C) — framing the subject and removing edge distractions
+  - Background Removal — isolating the subject cleanly with a Layer Mask
   - Brightness / Contrast Adjustment Layer — enhancing lighting and clarity
   - Color Balance Adjustment Layer — cool cyan/blue tone matching the UI
   - Hue / Saturation Adjustment Layer — balancing color intensity

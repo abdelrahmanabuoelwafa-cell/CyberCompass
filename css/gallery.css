@@ -20,8 +20,33 @@
 }
 
 #gallery .gallery-media {
+  position: relative;
   height: var(--media-height-sm);
   background-image: var(--grad-glow);
+}
+
+#gallery .gallery-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-content);
+  display: flex;
+  align-items: flex-end;
+  padding: var(--space-4);
+  background-color: var(--nav-bg);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+#gallery .gallery-card:hover .gallery-overlay,
+#gallery .gallery-card:focus-within .gallery-overlay {
+  opacity: 1;
+}
+
+#gallery .gallery-overlay-text {
+  margin-bottom: 0;
+  color: var(--text);
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
 }
 
 #gallery .gallery-body {

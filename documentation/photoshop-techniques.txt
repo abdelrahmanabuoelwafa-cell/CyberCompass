@@ -114,18 +114,19 @@ Member 5 — Abdelrahman Abdallah (Design System + Safe Internet)
   Original      : images/original/member5/original.png
   PSD           : photoshop/member5/image5-Aboelwafa.psd
   Image         : images/edited/member5/edited.png
-  Technique     : Framing, exposure/contrast boost, and cyber-blue color grading
-  Tools         : Crop Tool (C), Brightness/Contrast Adjustment Layer,
+  Technique     : Framing, background removal, exposure/contrast boost, and cyber-blue color grading
+  Tools         : Crop Tool (C), Background Removal (Layer Mask), Brightness/Contrast Adjustment Layer,
                   Color Balance Adjustment Layer, Hue/Saturation Adjustment Layer
   Steps         : 1. Open original.png and apply Crop Tool (C) to focus on the
                      subject and remove distracting background edges.
-                  2. Add Layer > New Adjustment Layer > Brightness/Contrast
+                  2. Remove the original background cleanly using a Layer Mask.
+                  3. Add Layer > New Adjustment Layer > Brightness/Contrast
                      (Brightness +10, Contrast +15) to clarify details.
-                  3. Add Layer > New Adjustment Layer > Color Balance
+                  4. Add Layer > New Adjustment Layer > Color Balance
                      (Cyan-Red -15, Yellow-Blue +20) for a cool cyber-blue tone.
-                  4. Add Layer > New Adjustment Layer > Hue/Saturation to
+                  5. Add Layer > New Adjustment Layer > Hue/Saturation to
                      balance saturation (+10) with the dark navy UI palette.
-                  5. Save layered working file as image5-Aboelwafa.psd and
+                  6. Save layered working file as image5-Aboelwafa.psd and
                      export final web image as edited.png.
   Notes         : Layered Adjustment Layers preserved in image5-Aboelwafa.psd.
 
