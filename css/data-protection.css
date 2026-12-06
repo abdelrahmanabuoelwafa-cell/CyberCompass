@@ -1,8 +1,33 @@
-/* ==========================================================================
-   CyberCompass — Data Protection page styles
+/* ===========================================================================
+   CyberCompass - Data Protection page styles
    Owner: Ziad Wael
    Prefix: data-
-   --------------------------------------------------------------------------
-   This file only uses tokens from css/global.css.
-   Every selector must start with #data or .data-.
    ========================================================================== */
+
+#data .data-points {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-8);
+}
+
+#data .data-point {
+  min-width: 0;
+  padding-block: var(--space-4);
+  border-bottom: var(--border-width) solid var(--border-subtle);
+}
+
+#data .data-point h3 {
+  margin-bottom: var(--space-2);
+  font-size: var(--text-lg);
+}
+
+#data .data-point p {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+@media (max-width: 768px) {
+  #data .data-points {
+    grid-template-columns: 1fr;
+  }
+}
