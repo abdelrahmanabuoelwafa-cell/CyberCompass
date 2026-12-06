@@ -58,29 +58,28 @@
 
   <!-- 04 / PHISHING — Content owner: Salman.
        Styles live in css/phishing.css. Prefix: phishing- -->
-  <section id="phishing" aria-labelledby="phishing-title">
+  <section class="page-head phishing-head" aria-labelledby="phishing-title">
+    <div class="section-glow" aria-hidden="true"></div>
+    <div class="container page-head-inner">
+      <div class="page-head-copy">
+        <span class="eyebrow">04 / PHISHING AWARENESS</span>
+        <h1 id="phishing-title" class="page-head-title">Phishing <span class="page-head-title-accent">awareness</span></h1>
+        <p class="page-head-text">
+          Learn how to recognize urgent traps, fake login links, and deceptive messages before
+          they reach your accounts.
+        </p>
+      </div>
 
-    <!-- Hero -->
-    <div class="phishing-hero">
-      <div class="container phishing-hero-inner">
-        <div class="phishing-hero-copy">
-          <p class="phishing-eyebrow">04 / Phishing awareness</p>
-          <h1 id="phishing-title" class="phishing-hero-title">Phishing <span class="phishing-hero-accent">awareness</span></h1>
-        </div>
-
-        <!-- Replace this block with a real image, for example:
-             <img class="phishing-hero-image" src="../images/edited/member3/Phishing-after.png" alt="Describe the photo" width="1600" height="1200" decoding="async">
-             Then remove role="img" and aria-label from the container. -->
-        <div class="phishing-hero-media" role="img" aria-label="Placeholder for the phishing hero image">
-          <p class="phishing-hero-placeholder"><img src="../images/image_for_page/phishing.jpg" alt="A photo of a hook stealing an email" width="1800" height="1200" decoding="async"></p>
-        </div>
+      <div class="hero-media fade-up delay-2">
+        <img src="../images/image_for_page/Phishing.jpg" alt="A photo of a hook stealing an email" width="1800" height="1200" decoding="async">
       </div>
     </div>
+  </section>
 
-    <!-- Article -->
-    <div class="section">
-      <div class="container">
-        <article class="phishing-article">
+  <section id="phishing" class="section" aria-labelledby="phishing-article-title">
+    <div class="section-glow" aria-hidden="true"></div>
+    <div class="container">
+      <article class="phishing-article">
           <h2 id="phishing-article-title" class="phishing-article-title">How to Spot a Phishing Message ?</h2>
           <p class="phishing-subtitle">a message that makes you panic deserves a second look</p>
 
@@ -168,9 +167,7 @@
             <a class="btn btn-secondary" href="password.html">Back to passwords</a>
           </div>
         </article>
-      </div>
     </div>
-
   </section>
 
 </main>
