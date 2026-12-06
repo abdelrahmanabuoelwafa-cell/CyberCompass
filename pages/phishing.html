@@ -1,18 +1,18 @@
 ﻿<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
-  <title>Phishing Awareness â€” CyberCompass</title>
-  <meta name="description" content="Phishing awareness guidance â€” CyberCompass.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Phishing Awareness — CyberCompass</title>
+<meta name="description" content="Learn what phishing is, how to spot a fake message, and what to do if you clicked a suspicious link.">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="../css/global.css">
-  <link rel="stylesheet" href="../css/phishing.css">
+<link rel="stylesheet" href="../css/global.css">
+<link rel="stylesheet" href="../css/phishing.css">
 </head>
 <body>
 
@@ -55,30 +55,124 @@
 </header>
 
 <main id="main-content">
-  <!-- 04 / PHISHING AWARENESS â€” Owner: Salman -->
-  <section id="phishing" class="page-head phishing-head" aria-labelledby="phishing-title">
-    <div class="section-glow" aria-hidden="true"></div>
-    <div class="container page-head-inner">
-      <div class="page-head-copy">
-        <span class="eyebrow">04 / PHISHING AWARENESS</span>
-        <h1 id="phishing-title" class="page-head-title">Phishing <span class="page-head-title-accent">awareness</span></h1>
-        <p class="page-head-text">
-          Reserved for Salman's Phishing Awareness content.
-        </p>
-      </div>
 
-      <div class="hero-media fade-up delay-2" role="img" aria-label="Placeholder for section image">
-        <div class="hero-placeholder">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-            <rect x="3" y="4" width="18" height="16" rx="2" />
-            <circle cx="8.5" cy="9.5" r="1.5" />
-            <path d="M21 16l-5-5-6 6-3-3-4 4" />
-          </svg>
-          <p class="hero-placeholder-title">Section image placeholder</p>
-          <p class="hero-placeholder-text">Replace this block with your edited image from images/edited/ and keep the glowing frame.</p>
+  <!-- 04 / PHISHING — Content owner: Salman.
+       Styles live in css/phishing.css. Prefix: phishing- -->
+  <section id="phishing" aria-labelledby="phishing-title">
+
+    <!-- Hero -->
+    <div class="phishing-hero">
+      <div class="container phishing-hero-inner">
+        <div class="phishing-hero-copy">
+          <p class="phishing-eyebrow">04 / Phishing awareness</p>
+          <h1 id="phishing-title" class="phishing-hero-title">Phishing <span class="phishing-hero-accent">awareness</span></h1>
         </div>
-      </div>    </div>
+
+        <!-- Replace this block with a real image, for example:
+             <img class="phishing-hero-image" src="../images/edited/member3/phishing-edited.jpg" alt="Describe the photo" width="1600" height="1200" decoding="async">
+             Then remove role="img" and aria-label from the container. -->
+        <div class="phishing-hero-media" role="img" aria-label="Placeholder for the phishing hero image">
+          <p class="phishing-hero-placeholder"><img src="../images/image_for_page/phishing.jpg" alt="A photo of a hook stealing an email" width="1800" height="1200" decoding="async"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Article -->
+    <div class="section">
+      <div class="container">
+        <article class="phishing-article">
+          <h2 id="phishing-article-title" class="phishing-article-title">How to Spot a Phishing Message ?</h2>
+          <p class="phishing-subtitle">a message that makes you panic deserves a second look</p>
+
+          <p>
+            Phishing is a trick where someone pretends to be a company or a school or a friend so you
+            hand over something private like a password The message can arrive by
+            email, text, phone call, or a link in a chat. Attackers rarely break into anything They
+            simply <strong class="phishing-highlight">rely on you reacting before you think</strong>.
+            That is why almost every phishing message tries to create <strong>urgency</strong>:
+            “your account will close today”, “you won a prize”.
+          </p>
+
+          <p>
+            The best defence is a short pause, Before you click check who is really writing,
+           where the link really goes? and what the message wants from you?
+            A real company will not ask for your password and it will not mind if you open its website
+            yourself instead of using the link
+            If you are unsure, type the address in your browser or use a saved bookmark and contact the company using the number on its official site.
+          </p>
+
+          <div class="phishing-table-card">
+            <p class="phishing-table-title" id="phishing-table-title">How a real message compares with a phishing message</p>
+            <div class="phishing-table-wrap">
+              <table class="phishing-table" aria-labelledby="phishing-table-title">
+                <thead>
+                  <tr>
+                    <th scope="col">What to check</th>
+                    <th scope="col">Usually in a real message</th>
+                    <th scope="col">Often in a phishing message</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Sender address</th>
+                    <td>Matches the company’s real domain</td>
+                    <td>Looks similar but is slightly off, like support@acc0unt-help.example</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Greeting</th>
+                    <td>Uses your name</td>
+                    <td>“Dear customer” or “Dear user”</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Tone</th>
+                    <td>Calm and clear</td>
+                    <td>Threats, deadlines, or too-good-to-be-true offers</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Link</th>
+                    <td>Goes to the official website</td>
+                    <td>Hidden behind a button, or points to a strange address like login-verify.example</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Request</th>
+                    <td>Never asks for your password or codes</td>
+                    <td>Asks you to “confirm” a password, PIN, or code</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <p>
+            Phishing does not only come by email. A text about a missing parcel, a caller who says they
+            are from “support”, or a login page that looks perfect but sits at the wrong address are all
+            the same trick in a different costume. Whatever the channel, the rule stays the same:
+            <strong class="phishing-highlight">never share a password or a verification code with someone who contacted you first</strong>.
+            Turning on <u>two-step verification</u> adds a second lock, so a stolen password alone is not enough.
+          </p>
+
+          <p>
+            If you already clicked, stay calm. Close the page and do not type anything. If you entered a
+            password, change it right away, and change it on any other site where you used the same one.
+            Then look through the account for activity you do not recognise and tell the company, your
+            school, or your workplace so they can help. Delete the message afterwards, and report it if
+            your email app has a report button.
+          </p>
+
+          <p class="phishing-note">
+            Example addresses on this page are made up and use the reserved .example name, so they point nowhere.
+          </p>
+
+          <div class="phishing-actions">
+            <a class="btn btn-primary" href="data-protection.html">Next: protect your data</a>
+            <a class="btn btn-secondary" href="password.html">Back to passwords</a>
+          </div>
+        </article>
+      </div>
+    </div>
+
   </section>
+
 </main>
 
 <footer class="footer">
@@ -122,7 +216,7 @@
     </div>
 
     <div class="footer-bottom">
-      <span>Â© 2026 CyberCompass. A student-built awareness project.</span>
+      <span>© 2026 CyberCompass. A student-built awareness project.</span>
       <span>Navigate the digital world safely.</span>
     </div>
   </div>
